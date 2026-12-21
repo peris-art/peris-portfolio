@@ -1,0 +1,1208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the software development projects and technical work of Peris Ruguru Njoroge.">
+    <title>Projects | Peris Ruguru Njoroge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --background: #FAF8FF;
+            --purple: #A875D1;
+            --deep-purple: #7950B5;
+            --light-purple: #E8D9FA;
+            --dark: #292633;
+            --gray: #77717F;
+            --white: #FFFFFF;
+            --border: #E9DFF0;
+            --shadow: 0 12px 35px rgba(75, 45, 105, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--background);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        /* HEADER */
+
+        header {
+            width: 100%;
+            background: rgba(250, 248, 255, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .logo-mark {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(135deg, var(--purple), var(--deep-purple));
+            color: var(--white);
+            border-radius: 13px;
+            font-family: 'Manrope', sans-serif;
+            font-weight: 800;
+            font-size: 17px;
+        }
+
+        .logo-text {
+            font-family: 'Manrope', sans-serif;
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--dark);
+        }
+
+        .logo-text span {
+            color: var(--deep-purple);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: var(--gray);
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--deep-purple);
+        }
+
+        .nav-links a.active::after {
+            content: "";
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background: var(--purple);
+            border-radius: 50%;
+            left: 50%;
+            bottom: -10px;
+            transform: translateX(-50%);
+        }
+
+        .nav-download {
+            padding: 11px 18px;
+            background: var(--deep-purple);
+            color: var(--white);
+            border-radius: 9px;
+            font-size: 12px;
+            font-weight: 700;
+            transition: 0.3s;
+            white-space: nowrap;
+        }
+
+        .nav-download:hover {
+            background: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--dark);
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* PAGE INTRO */
+
+        .page-intro {
+            padding: 85px 0 70px;
+            text-align: center;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(232, 217, 250, 0.7), transparent 30%),
+                radial-gradient(circle at 85% 70%, rgba(200, 168, 230, 0.2), transparent 28%);
+        }
+
+        .eyebrow {
+            display: inline-block;
+            color: var(--deep-purple);
+            background: var(--light-purple);
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .page-intro h1 {
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(35px, 5vw, 55px);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .page-intro h1 span {
+            color: var(--deep-purple);
+        }
+
+        .page-intro p {
+            max-width: 660px;
+            margin: auto;
+            color: var(--gray);
+            font-size: 15px;
+        }
+
+        /* SECTION HEADINGS */
+
+        section {
+            padding: 65px 0;
+        }
+
+        .section-heading {
+            margin-bottom: 35px;
+        }
+
+        .section-heading.center {
+            text-align: center;
+        }
+
+        .section-heading h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .section-heading h2 span {
+            color: var(--deep-purple);
+        }
+
+        .section-heading p {
+            color: var(--gray);
+            font-size: 14px;
+            max-width: 640px;
+        }
+
+        .section-heading.center p {
+            margin: auto;
+        }
+
+        /* PROJECT CARDS */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 19px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--purple);
+        }
+
+        .project-visual {
+            min-height: 205px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #E8D9FA, #F7F0FF);
+        }
+
+        .project-visual.crimewatch {
+            background: linear-gradient(135deg, #DCD2F4, #EEE8FC);
+        }
+
+        .project-visual.landlord {
+            background: linear-gradient(135deg, #E8D9FA, #F4EAFE);
+        }
+
+        .project-visual.portfolio {
+            background: linear-gradient(135deg, #D9C6F0, #F3EAFB);
+        }
+
+        .visual-window {
+            width: 75%;
+            max-width: 330px;
+            min-height: 140px;
+            background: var(--white);
+            border: 1px solid rgba(121, 80, 181, 0.18);
+            border-radius: 12px;
+            box-shadow: 0 12px 30px rgba(65, 40, 90, 0.12);
+            padding: 13px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .window-top {
+            display: flex;
+            gap: 5px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .window-top span {
+            width: 7px;
+            height: 7px;
+            background: #C8A7E5;
+            border-radius: 50%;
+        }
+
+        .window-content {
+            display: flex;
+            gap: 10px;
+            margin-top: 12px;
+        }
+
+        .window-sidebar {
+            width: 25%;
+            min-height: 80px;
+            background: #F1EAF9;
+            border-radius: 6px;
+        }
+
+        .window-main {
+            flex: 1;
+        }
+
+        .window-line {
+            height: 7px;
+            background: #E8D9FA;
+            border-radius: 5px;
+            margin-bottom: 8px;
+        }
+
+        .window-line.short {
+            width: 55%;
+        }
+
+        .window-line.medium {
+            width: 75%;
+        }
+
+        .window-boxes {
+            display: flex;
+            gap: 7px;
+            margin-top: 12px;
+        }
+
+        .window-boxes span {
+            flex: 1;
+            height: 35px;
+            background: #F1EAF9;
+            border-radius: 5px;
+        }
+
+        .map-preview {
+            width: 75%;
+            max-width: 330px;
+            height: 145px;
+            background: #F9F7FC;
+            border: 1px solid rgba(121, 80, 181, 0.18);
+            border-radius: 12px;
+            box-shadow: 0 12px 30px rgba(65, 40, 90, 0.12);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-road {
+            position: absolute;
+            background: white;
+            border: 1px solid #E6DDF0;
+            transform: rotate(-25deg);
+        }
+
+        .road-one {
+            width: 130%;
+            height: 17px;
+            top: 55px;
+            left: -20px;
+        }
+
+        .road-two {
+            width: 120%;
+            height: 13px;
+            top: 105px;
+            left: -15px;
+            transform: rotate(25deg);
+        }
+
+        .road-three {
+            width: 13px;
+            height: 170%;
+            top: -25px;
+            left: 55%;
+            transform: rotate(35deg);
+        }
+
+        .map-pin {
+            position: absolute;
+            width: 17px;
+            height: 17px;
+            background: var(--deep-purple);
+            border: 3px solid white;
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(-45deg);
+            box-shadow: 0 3px 8px rgba(50, 30, 80, 0.2);
+        }
+
+        .pin-one {
+            top: 35px;
+            left: 28%;
+        }
+
+        .pin-two {
+            top: 85px;
+            left: 65%;
+        }
+
+        .pin-three {
+            top: 55px;
+            left: 80%;
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .project-category {
+            color: var(--deep-purple);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        .project-status {
+            padding: 6px 11px;
+            border-radius: 20px;
+            background: #F1EAF9;
+            color: var(--deep-purple);
+            font-size: 10px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .project-content h3 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 20px;
+            margin-bottom: 11px;
+        }
+
+        .project-content > p {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .project-label {
+            font-size: 11px;
+            color: var(--dark);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .technology-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .technology-tags span {
+            padding: 6px 11px;
+            border: 1px solid var(--border);
+            background: #FBF9FE;
+            color: var(--deep-purple);
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--deep-purple);
+            font-size: 12px;
+            font-weight: 800;
+            transition: 0.3s;
+        }
+
+        .project-link:hover {
+            color: var(--dark);
+            gap: 12px;
+        }
+
+        /* DEVELOPMENT NOTE */
+
+        .development-section {
+            background: #F1EAF9;
+        }
+
+        .development-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .development-box h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 29px;
+            line-height: 1.3;
+            margin-bottom: 15px;
+        }
+
+        .development-box h2 span {
+            color: var(--deep-purple);
+        }
+
+        .development-box p {
+            color: var(--gray);
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .development-points {
+            display: grid;
+            gap: 13px;
+        }
+
+        .development-point {
+            display: flex;
+            gap: 13px;
+            align-items: flex-start;
+            background: var(--white);
+            padding: 17px;
+            border-radius: 13px;
+            border: 1px solid var(--border);
+        }
+
+        .point-icon {
+            width: 32px;
+            height: 32px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border-radius: 9px;
+            background: var(--light-purple);
+            color: var(--deep-purple);
+            font-weight: 800;
+        }
+
+        .development-point h3 {
+            font-size: 13px;
+            margin-bottom: 3px;
+        }
+
+        .development-point p {
+            font-size: 11px;
+            margin: 0;
+        }
+
+        /* CTA */
+
+        .cta-section {
+            padding: 75px 0;
+            text-align: center;
+        }
+
+        .cta-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            border-radius: 22px;
+            padding: 45px 25px;
+        }
+
+        .cta-box h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 29px;
+            margin-bottom: 12px;
+        }
+
+        .cta-box p {
+            max-width: 560px;
+            margin: 0 auto 25px;
+            color: var(--gray);
+            font-size: 14px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 23px;
+            background: var(--deep-purple);
+            color: var(--white);
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: var(--dark);
+            transform: translateY(-3px);
+        }
+
+        .button-outline {
+            display: inline-block;
+            padding: 12px 22px;
+            border: 1px solid var(--deep-purple);
+            color: var(--deep-purple);
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 700;
+            margin-left: 10px;
+            transition: 0.3s;
+        }
+
+        .button-outline:hover {
+            background: var(--light-purple);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #292633;
+            color: var(--white);
+            padding: 30px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-content p {
+            color: #C5BFCE;
+            font-size: 12px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #D7C9E8;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 1000px) {
+            .nav-links {
+                gap: 15px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 850px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-download {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 82px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 22px 5%;
+                border-bottom: 1px solid var(--border);
+                box-shadow: var(--shadow);
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-links a.active::after {
+                display: none;
+            }
+
+            .development-box {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .navbar {
+                min-height: 72px;
+            }
+
+            .logo-text {
+                font-size: 15px;
+            }
+
+            .page-intro {
+                padding: 65px 0 50px;
+            }
+
+            section {
+                padding: 48px 0;
+            }
+
+            .section-heading h2 {
+                font-size: 25px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-content {
+                padding: 21px;
+            }
+
+            .development-box h2 {
+                font-size: 25px;
+            }
+
+            .cta-box h2 {
+                font-size: 24px;
+            }
+
+            .button-outline {
+                margin: 12px 0 0;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-links {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <div class="logo-mark">PN</div>
+                <div class="logo-text">Peris<span>.dev</span></div>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="assets/Peris-Ruguru-Njoroge-CV.pdf"
+               class="nav-download"
+               download>
+                Download CV ↓
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRO -->
+        <section class="page-intro">
+            <div class="container">
+
+                <span class="eyebrow">My work & creations</span>
+
+                <h1>Projects I've <span>Worked On</span></h1>
+
+                <p>
+                    A collection of practical projects, development
+                    experiments and ideas that reflect my growing
+                    understanding of software development and technology.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section>
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">Selected work</span>
+                    <h2>Exploring Ideas Through <span>Code</span></h2>
+                    <p>
+                        Each project represents an opportunity to learn,
+                        solve problems and strengthen my technical abilities.
+                    </p>
+                </div>
+
+
+                <div class="projects-grid">
+
+                    <!-- CRIMEWATCH -->
+                    <article class="project-card">
+
+                        <div class="project-visual crimewatch">
+
+                            <div class="map-preview">
+                                <div class="map-road road-one"></div>
+                                <div class="map-road road-two"></div>
+                                <div class="map-road road-three"></div>
+
+                                <div class="map-pin pin-one"></div>
+                                <div class="map-pin pin-two"></div>
+                                <div class="map-pin pin-three"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-meta">
+                                <span class="project-category">Web Application</span>
+                                <span class="project-status">Development Project</span>
+                            </div>
+
+                            <h3>CrimeWatch</h3>
+
+                            <p>
+                                A crime-reporting and mapping project designed
+                                around the presentation of crime-related
+                                information through an interactive web interface.
+                                The project explores how location-based data
+                                can be represented visually.
+                            </p>
+
+                            <div class="project-label">Technologies explored</div>
+
+                            <div class="technology-tags">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Leaflet</span>
+                                <span>XAMPP</span>
+                            </div>
+
+                            <a href="https://github.com/peris-art"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="project-link">
+                                Explore my GitHub →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- LANDLORD TENANT -->
+                    <article class="project-card">
+
+                        <div class="project-visual landlord">
+
+                            <div class="visual-window">
+
+                                <div class="window-top">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="window-content">
+
+                                    <div class="window-sidebar"></div>
+
+                                    <div class="window-main">
+                                        <div class="window-line medium"></div>
+                                        <div class="window-line short"></div>
+
+                                        <div class="window-boxes">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+
+                                        <div class="window-line"></div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-meta">
+                                <span class="project-category">Management System</span>
+                                <span class="project-status">Concept / Planning</span>
+                            </div>
+
+                            <h3>Landlord–Tenant Management System</h3>
+
+                            <p>
+                                A proposed web-based system intended to
+                                streamline interactions between landlords
+                                and tenants. The concept explores property
+                                management, tenant information, rent
+                                tracking and communication.
+                            </p>
+
+                            <div class="project-label">Planned technologies</div>
+
+                            <div class="technology-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>XAMPP</span>
+                            </div>
+
+                            <span class="project-link">
+                                Currently exploring the system design
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PORTFOLIO -->
+                    <article class="project-card">
+
+                        <div class="project-visual portfolio">
+
+                            <div class="visual-window">
+
+                                <div class="window-top">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="window-content">
+
+                                    <div class="window-sidebar"></div>
+
+                                    <div class="window-main">
+                                        <div class="window-line short"></div>
+                                        <div class="window-line medium"></div>
+                                        <div class="window-line"></div>
+
+                                        <div class="window-boxes">
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-meta">
+                                <span class="project-category">Personal Website</span>
+                                <span class="project-status">In Progress</span>
+                            </div>
+
+                            <h3>Peris.dev — Personal Portfolio</h3>
+
+                            <p>
+                                A personal portfolio website created to
+                                present my academic background, technical
+                                skills, development projects and professional
+                                interests in one accessible place.
+                            </p>
+
+                            <div class="project-label">Technologies</div>
+
+                            <div class="technology-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Responsive Design</span>
+                            </div>
+
+                            <span class="project-link">
+                                You are currently viewing this project
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- DEVELOPMENT APPROACH -->
+        <section class="development-section">
+
+            <div class="container development-box">
+
+                <div>
+
+                    <span class="eyebrow">My approach</span>
+
+                    <h2>Building Skills Through <span>Practical Projects</span></h2>
+
+                    <p>
+                        I believe that developing technical ability requires
+                        more than understanding programming concepts.
+                        Applying what I learn through practical projects
+                        helps me identify challenges, experiment with
+                        solutions and improve my problem-solving skills.
+                    </p>
+
+                    <p>
+                        As I continue studying computer science, I intend
+                        to explore more advanced programming concepts,
+                        artificial intelligence and computer systems.
+                    </p>
+
+                </div>
+
+
+                <div class="development-points">
+
+                    <div class="development-point">
+                        <div class="point-icon">01</div>
+                        <div>
+                            <h3>Learning by Building</h3>
+                            <p>
+                                Turning programming concepts into practical
+                                applications and experiments.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="development-point">
+                        <div class="point-icon">02</div>
+                        <div>
+                            <h3>Problem-Solving</h3>
+                            <p>
+                                Understanding problems and exploring
+                                structured technical solutions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="development-point">
+                        <div class="point-icon">03</div>
+                        <div>
+                            <h3>Continuous Improvement</h3>
+                            <p>
+                                Refining existing work while learning
+                                new technologies and development practices.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA -->
+        <section class="cta-section">
+
+            <div class="container">
+
+                <div class="cta-box">
+
+                    <h2>Have a Project or Opportunity in Mind?</h2>
+
+                    <p>
+                        I am interested in learning, collaborating and
+                        connecting with people who share an interest
+                        in technology and innovation.
+                    </p>
+
+                    <a href="contact.html" class="button">
+                        Let's Connect →
+                    </a>
+
+                    <a href="https://github.com/peris-art"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="button-outline">
+                        Visit GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="currentYear"></span>
+                Peris Ruguru Njoroge. All rights reserved.
+            </p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("show");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+
+            menuToggle.textContent = isOpen ? "×" : "☰";
+        });
+
+        // Close the mobile menu after selecting a page.
+        document.querySelectorAll("#navLinks a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navLinks.classList.remove("show");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+                menuToggle.textContent = "☰";
+            });
+        });
+
+        // Automatically display the current year.
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>

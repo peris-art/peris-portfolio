@@ -1,0 +1,898 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Peris Ruguru Njoroge for professional opportunities, collaborations and technology-related discussions.">
+    <title>Contact | Peris Ruguru Njoroge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --background: #FAF8FF;
+            --purple: #A875D1;
+            --deep-purple: #7950B5;
+            --light-purple: #E8D9FA;
+            --dark: #292633;
+            --gray: #77717F;
+            --white: #FFFFFF;
+            --border: #E9DFF0;
+            --shadow: 0 12px 35px rgba(75, 45, 105, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--background);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input,
+        textarea {
+            font: inherit;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        /* HEADER */
+
+        header {
+            width: 100%;
+            background: rgba(250, 248, 255, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .logo-mark {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(135deg, var(--purple), var(--deep-purple));
+            color: var(--white);
+            border-radius: 13px;
+            font-family: 'Manrope', sans-serif;
+            font-weight: 800;
+            font-size: 17px;
+        }
+
+        .logo-text {
+            font-family: 'Manrope', sans-serif;
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--dark);
+        }
+
+        .logo-text span {
+            color: var(--deep-purple);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: var(--gray);
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--deep-purple);
+        }
+
+        .nav-links a.active::after {
+            content: "";
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background: var(--purple);
+            border-radius: 50%;
+            left: 50%;
+            bottom: -10px;
+            transform: translateX(-50%);
+        }
+
+        .nav-download {
+            padding: 11px 18px;
+            background: var(--deep-purple);
+            color: var(--white);
+            border-radius: 9px;
+            font-size: 12px;
+            font-weight: 700;
+            transition: 0.3s;
+            white-space: nowrap;
+        }
+
+        .nav-download:hover {
+            background: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--dark);
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* PAGE INTRO */
+
+        .page-intro {
+            padding: 85px 0 70px;
+            text-align: center;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(232, 217, 250, 0.7), transparent 30%),
+                radial-gradient(circle at 85% 70%, rgba(200, 168, 230, 0.2), transparent 28%);
+        }
+
+        .eyebrow {
+            display: inline-block;
+            color: var(--deep-purple);
+            background: var(--light-purple);
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .page-intro h1 {
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(35px, 5vw, 55px);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .page-intro h1 span {
+            color: var(--deep-purple);
+        }
+
+        .page-intro p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--gray);
+            font-size: 15px;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact-section {
+            padding: 75px 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 35px;
+            align-items: start;
+        }
+
+        .contact-info {
+            padding: 15px 0;
+        }
+
+        .contact-info h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 30px;
+            line-height: 1.3;
+            margin-bottom: 17px;
+        }
+
+        .contact-info h2 span {
+            color: var(--deep-purple);
+        }
+
+        .contact-info > p {
+            color: var(--gray);
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .contact-details {
+            display: grid;
+            gap: 17px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            padding: 17px;
+            border-radius: 13px;
+            transition: 0.3s;
+        }
+
+        .contact-item:hover {
+            border-color: var(--purple);
+            transform: translateX(4px);
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            background: var(--light-purple);
+            color: var(--deep-purple);
+            border-radius: 12px;
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+        .contact-item h3 {
+            font-size: 13px;
+            margin-bottom: 3px;
+        }
+
+        .contact-item p,
+        .contact-item a {
+            color: var(--gray);
+            font-size: 12px;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-item a:hover {
+            color: var(--deep-purple);
+        }
+
+        .social-section {
+            margin-top: 30px;
+        }
+
+        .social-section h3 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 16px;
+            margin-bottom: 13px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            display: inline-block;
+            padding: 10px 17px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            color: var(--deep-purple);
+            background: var(--white);
+            font-size: 12px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--deep-purple);
+            color: var(--white);
+        }
+
+        /* CONTACT FORM */
+
+        .contact-form-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form-card h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .contact-form-card > p {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 19px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            outline: none;
+            background: #FCFAFF;
+            color: var(--dark);
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: var(--purple);
+            box-shadow: 0 0 0 3px rgba(168, 117, 209, 0.12);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 145px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            background: var(--deep-purple);
+            color: var(--white);
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-button:hover {
+            background: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        .form-note {
+            margin-top: 13px;
+            text-align: center;
+            color: var(--gray);
+            font-size: 11px;
+        }
+
+        /* CONTACT BANNER */
+
+        .contact-banner-section {
+            padding: 0 0 75px;
+        }
+
+        .contact-banner {
+            background: linear-gradient(120deg, #7950B5, #A875D1);
+            padding: 40px;
+            border-radius: 20px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .contact-banner h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .contact-banner p {
+            font-size: 13px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #292633;
+            color: var(--white);
+            padding: 30px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-content p {
+            color: #C5BFCE;
+            font-size: 12px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #D7C9E8;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 1000px) {
+            .nav-links {
+                gap: 15px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .contact-grid {
+                gap: 25px;
+            }
+        }
+
+        @media (max-width: 850px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-download {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 82px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 22px 5%;
+                border-bottom: 1px solid var(--border);
+                box-shadow: var(--shadow);
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-links a.active::after {
+                display: none;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                min-height: 72px;
+            }
+
+            .logo-text {
+                font-size: 15px;
+            }
+
+            .page-intro {
+                padding: 65px 0 50px;
+            }
+
+            .contact-section {
+                padding: 50px 0;
+            }
+
+            .contact-info h2 {
+                font-size: 26px;
+            }
+
+            .contact-form-card {
+                padding: 24px 19px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-banner {
+                padding: 30px 20px;
+            }
+
+            .contact-banner h2 {
+                font-size: 23px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-links {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <div class="logo-mark">PN</div>
+                <div class="logo-text">Peris<span>.dev</span></div>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <a href="assets/Peris-Ruguru-Njoroge-CV.pdf"
+               class="nav-download"
+               download>
+                Download CV ↓
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRO -->
+        <section class="page-intro">
+            <div class="container">
+
+                <span class="eyebrow">Let's connect</span>
+
+                <h1>Get In <span>Touch</span></h1>
+
+                <p>
+                    Have an opportunity, a project idea or simply want
+                    to connect? I'd be happy to hear from you.
+                    Feel free to reach out.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT CONTENT -->
+        <section class="contact-section">
+
+            <div class="container contact-grid">
+
+                <!-- CONTACT INFORMATION -->
+                <div class="contact-info">
+
+                    <span class="eyebrow">Contact information</span>
+
+                    <h2>Let's Start a <span>Conversation</span></h2>
+
+                    <p>
+                        Whether you are reaching out about a professional
+                        opportunity, a possible collaboration or a
+                        technology-related discussion, you can connect
+                        with me through the platforms below.
+                    </p>
+
+
+                    <div class="contact-details">
+
+                        <div class="contact-item">
+                            <div class="contact-icon">@</div>
+
+                            <div>
+                                <h3>Email</h3>
+                                <p>Contact me through the message form.</p>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-item">
+                            <div class="contact-icon">in</div>
+
+                            <div>
+                                <h3>LinkedIn</h3>
+                                <a href="https://www.linkedin.com/in/peris-njoroge-a15862423"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    View my LinkedIn profile
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-item">
+                            <div class="contact-icon">GH</div>
+
+                            <div>
+                                <h3>GitHub</h3>
+                                <a href="https://github.com/peris-art"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Explore my GitHub profile
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="social-section">
+
+                        <h3>Find me online</h3>
+
+                        <div class="social-links">
+
+                            <a href="https://www.linkedin.com/in/peris-njoroge-a15862423"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                LinkedIn ↗
+                            </a>
+
+                            <a href="https://github.com/peris-art"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                GitHub ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form-card">
+
+                    <h2>Send Me a Message</h2>
+
+                    <p>
+                        Fill in the details below and tell me what
+                        you'd like to discuss.
+                    </p>
+
+                    <form id="contactForm"
+                          action="contact.php"
+                          method="POST">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+
+                                <input type="text"
+                                       id="name"
+                                       name="name"
+                                       placeholder="Enter your name"
+                                       maxlength="100"
+                                       autocomplete="name"
+                                       required>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+
+                                <input type="email"
+                                       id="email"
+                                       name="email"
+                                       placeholder="Enter your email"
+                                       maxlength="150"
+                                       autocomplete="email"
+                                       required>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="subject">Subject</label>
+
+                            <input type="text"
+                                   id="subject"
+                                   name="subject"
+                                   placeholder="What would you like to discuss?"
+                                   maxlength="150"
+                                   required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">Your Message</label>
+
+                            <textarea id="message"
+                                      name="message"
+                                      placeholder="Write your message here..."
+                                      maxlength="5000"
+                                      required></textarea>
+
+                        </div>
+
+
+                        <button type="submit" class="submit-button">
+                            Send Message →
+                        </button>
+
+                        <p class="form-note">
+                            Your message will be handled through the
+                            website's contact system.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT BANNER -->
+        <section class="contact-banner-section">
+
+            <div class="container">
+
+                <div class="contact-banner">
+
+                    <h2>Good Things Start With a Conversation.</h2>
+
+                    <p>
+                        I look forward to connecting with people,
+                        exploring ideas and discovering opportunities
+                        to grow and contribute in technology.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="currentYear"></span>
+                Peris Ruguru Njoroge. All rights reserved.
+            </p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("show");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+
+            menuToggle.textContent = isOpen ? "×" : "☰";
+        });
+
+        // Close the mobile menu after selecting a page.
+        document.querySelectorAll("#navLinks a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navLinks.classList.remove("show");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+                menuToggle.textContent = "☰";
+            });
+        });
+
+        // Automatically display the current year.
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>

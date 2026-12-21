@@ -1,0 +1,18 @@
+# Protect database credentials
+config/database.php
+config/email.php
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Dependencies
+vendor/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

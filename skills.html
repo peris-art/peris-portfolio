@@ -1,0 +1,1107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the technical skills, programming languages, tools and ICT experience of Peris Ruguru Njoroge.">
+    <title>Skills | Peris Ruguru Njoroge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --background: #FAF8FF;
+            --purple: #A875D1;
+            --deep-purple: #7950B5;
+            --light-purple: #E8D9FA;
+            --dark: #292633;
+            --gray: #77717F;
+            --white: #FFFFFF;
+            --border: #E9DFF0;
+            --shadow: 0 12px 35px rgba(75, 45, 105, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--background);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        /* HEADER */
+
+        header {
+            width: 100%;
+            background: rgba(250, 248, 255, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .logo-mark {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(135deg, var(--purple), var(--deep-purple));
+            color: var(--white);
+            border-radius: 13px;
+            font-family: 'Manrope', sans-serif;
+            font-weight: 800;
+            font-size: 17px;
+        }
+
+        .logo-text {
+            font-family: 'Manrope', sans-serif;
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--dark);
+        }
+
+        .logo-text span {
+            color: var(--deep-purple);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: var(--gray);
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--deep-purple);
+        }
+
+        .nav-links a.active::after {
+            content: "";
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background: var(--purple);
+            border-radius: 50%;
+            left: 50%;
+            bottom: -10px;
+            transform: translateX(-50%);
+        }
+
+        .nav-download {
+            padding: 11px 18px;
+            background: var(--deep-purple);
+            color: var(--white);
+            border-radius: 9px;
+            font-size: 12px;
+            font-weight: 700;
+            transition: 0.3s;
+            white-space: nowrap;
+        }
+
+        .nav-download:hover {
+            background: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--dark);
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* PAGE INTRO */
+
+        .page-intro {
+            padding: 85px 0 65px;
+            text-align: center;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(232, 217, 250, 0.7), transparent 30%),
+                radial-gradient(circle at 85% 70%, rgba(200, 168, 230, 0.2), transparent 28%);
+        }
+
+        .eyebrow {
+            display: inline-block;
+            color: var(--deep-purple);
+            background: var(--light-purple);
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .page-intro h1 {
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(35px, 5vw, 55px);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .page-intro h1 span {
+            color: var(--deep-purple);
+        }
+
+        .page-intro p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--gray);
+            font-size: 15px;
+        }
+
+        /* GENERAL SECTIONS */
+
+        section {
+            padding: 65px 0;
+        }
+
+        .section-heading {
+            margin-bottom: 32px;
+        }
+
+        .section-heading.center {
+            text-align: center;
+        }
+
+        .section-heading h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .section-heading h2 span {
+            color: var(--deep-purple);
+        }
+
+        .section-heading p {
+            color: var(--gray);
+            font-size: 14px;
+            max-width: 620px;
+        }
+
+        .section-heading.center p {
+            margin: auto;
+        }
+
+        /* SKILL CARDS */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 23px;
+        }
+
+        .skill-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+            box-shadow: var(--shadow);
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--purple);
+        }
+
+        .skill-card-top {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 17px;
+        }
+
+        .skill-icon {
+            width: 49px;
+            height: 49px;
+            display: grid;
+            place-items: center;
+            background: var(--light-purple);
+            color: var(--deep-purple);
+            border-radius: 14px;
+            font-size: 21px;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+
+        .skill-card h3 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 18px;
+        }
+
+        .skill-card p {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .skill-tags span {
+            background: #F6F0FC;
+            border: 1px solid var(--border);
+            color: var(--deep-purple);
+            padding: 7px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        /* TECHNICAL EXPERIENCE */
+
+        .experience-section {
+            background: #F1EAF9;
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .experience-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .experience-card .number {
+            font-family: 'Manrope', sans-serif;
+            font-size: 27px;
+            font-weight: 800;
+            color: var(--purple);
+            margin-bottom: 12px;
+        }
+
+        .experience-card h3 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .experience-card p {
+            color: var(--gray);
+            font-size: 13px;
+        }
+
+        /* TOOLS */
+
+        .tools-container {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: var(--shadow);
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+
+        .tool-item {
+            padding: 19px 12px;
+            background: #FBF9FE;
+            border: 1px solid var(--border);
+            border-radius: 13px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .tool-item:hover {
+            background: var(--light-purple);
+            transform: translateY(-3px);
+        }
+
+        .tool-item strong {
+            display: block;
+            font-family: 'Manrope', sans-serif;
+            font-size: 13px;
+            margin-bottom: 4px;
+        }
+
+        .tool-item span {
+            font-size: 11px;
+            color: var(--gray);
+        }
+
+        /* LEARNING */
+
+        .learning-box {
+            background: linear-gradient(120deg, #7950B5, #A875D1);
+            border-radius: 22px;
+            padding: 42px;
+            color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .learning-content {
+            max-width: 680px;
+        }
+
+        .learning-box h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .learning-box p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .learning-badge {
+            min-width: 110px;
+            min-height: 110px;
+            border: 1px solid rgba(255,255,255,0.5);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            font-weight: 800;
+            font-size: 13px;
+            padding: 12px;
+        }
+
+        /* CTA */
+
+        .cta-section {
+            padding: 75px 0;
+            text-align: center;
+        }
+
+        .cta-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            border-radius: 22px;
+            padding: 45px 25px;
+        }
+
+        .cta-box h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 29px;
+            margin-bottom: 12px;
+        }
+
+        .cta-box p {
+            max-width: 550px;
+            margin: 0 auto 25px;
+            color: var(--gray);
+            font-size: 14px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 23px;
+            background: var(--deep-purple);
+            color: var(--white);
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: var(--dark);
+            transform: translateY(-3px);
+        }
+
+        .button-outline {
+            display: inline-block;
+            padding: 12px 22px;
+            border: 1px solid var(--deep-purple);
+            color: var(--deep-purple);
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 700;
+            margin-left: 10px;
+            transition: 0.3s;
+        }
+
+        .button-outline:hover {
+            background: var(--light-purple);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #292633;
+            color: var(--white);
+            padding: 30px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-content p {
+            color: #C5BFCE;
+            font-size: 12px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #D7C9E8;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 1000px) {
+            .nav-links {
+                gap: 15px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .experience-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 850px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-download {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 82px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 22px 5%;
+                border-bottom: 1px solid var(--border);
+                box-shadow: var(--shadow);
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-links a.active::after {
+                display: none;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tools-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                min-height: 72px;
+            }
+
+            .logo-text {
+                font-size: 15px;
+            }
+
+            .page-intro {
+                padding: 65px 0 50px;
+            }
+
+            section {
+                padding: 48px 0;
+            }
+
+            .section-heading h2 {
+                font-size: 25px;
+            }
+
+            .skill-card {
+                padding: 22px;
+            }
+
+            .experience-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tools-container {
+                padding: 20px;
+            }
+
+            .learning-box {
+                padding: 30px 24px;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .learning-badge {
+                min-width: 85px;
+                min-height: 85px;
+            }
+
+            .cta-box h2 {
+                font-size: 24px;
+            }
+
+            .button-outline {
+                margin: 12px 0 0;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-links {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <div class="logo-mark">PN</div>
+                <div class="logo-text">Peris<span>.dev</span></div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html" class="active">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="assets/Peris-Ruguru-Njoroge-CV.pdf"
+               class="nav-download"
+               download>
+                Download CV ↓
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE INTRO -->
+    <main>
+
+        <section class="page-intro">
+            <div class="container">
+
+                <span class="eyebrow">My capabilities</span>
+
+                <h1>Skills & <span>Technologies</span></h1>
+
+                <p>
+                    A growing collection of technical skills, practical experience
+                    and tools that I use as I continue developing my capabilities
+                    in computer science and technology.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- TECHNICAL SKILLS -->
+        <section>
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">Technical knowledge</span>
+                    <h2>My Technical <span>Skill Set</span></h2>
+                    <p>
+                        My current technical knowledge spans web development,
+                        programming, databases and computer systems.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <!-- WEB DEVELOPMENT -->
+                    <div class="skill-card">
+
+                        <div class="skill-card-top">
+                            <div class="skill-icon">&lt;/&gt;</div>
+                            <h3>Web Development</h3>
+                        </div>
+
+                        <p>
+                            Building and structuring web pages using front-end
+                            technologies, with an understanding of how different
+                            web components work together.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Responsive Design</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BACKEND -->
+                    <div class="skill-card">
+
+                        <div class="skill-card-top">
+                            <div class="skill-icon">{ }</div>
+                            <h3>Backend & Databases</h3>
+                        </div>
+
+                        <p>
+                            Developing foundational backend functionality and
+                            working with databases to store, retrieve and manage
+                            application data.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>XAMPP</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PROGRAMMING -->
+                    <div class="skill-card">
+
+                        <div class="skill-card-top">
+                            <div class="skill-icon">C</div>
+                            <h3>Programming Languages</h3>
+                        </div>
+
+                        <p>
+                            Developing programming and problem-solving skills
+                            through academic learning and practical exercises.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>C Programming</span>
+                            <span>Python — Learning</span>
+                            <span>Java — Academic Study</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- COMPUTER SYSTEMS -->
+                    <div class="skill-card">
+
+                        <div class="skill-card-top">
+                            <div class="skill-icon">PC</div>
+                            <h3>Computer Systems & ICT Support</h3>
+                        </div>
+
+                        <p>
+                            Practical exposure to computer setup, software
+                            configuration, basic troubleshooting and general
+                            ICT support activities.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Windows Installation</span>
+                            <span>Software Setup</span>
+                            <span>Printer Troubleshooting</span>
+                            <span>Hardware Setup</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DATABASE MANAGEMENT -->
+                    <div class="skill-card">
+
+                        <div class="skill-card-top">
+                            <div class="skill-icon">DB</div>
+                            <h3>Database Management</h3>
+                        </div>
+
+                        <p>
+                            Working with relational databases and understanding
+                            how information is organised and accessed within
+                            web applications.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>MySQL</span>
+                            <span>SQL Fundamentals</span>
+                            <span>Database Concepts</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DEVELOPMENT TOOLS -->
+                    <div class="skill-card">
+
+                        <div class="skill-card-top">
+                            <div class="skill-icon">⌘</div>
+                            <h3>Development Tools</h3>
+                        </div>
+
+                        <p>
+                            Using development environments and version-control
+                            platforms to write, organise and manage code.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Visual Studio Code</span>
+                            <span>GitHub</span>
+                            <span>XAMPP</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PRACTICAL EXPERIENCE -->
+        <section class="experience-section">
+
+            <div class="container">
+
+                <div class="section-heading center">
+                    <span class="eyebrow">Practical application</span>
+                    <h2>Where I Apply My <span>Knowledge</span></h2>
+                    <p>
+                        My technical development is supported by practical
+                        exposure through academic work, personal projects
+                        and ICT experience.
+                    </p>
+                </div>
+
+                <div class="experience-grid">
+
+                    <div class="experience-card">
+                        <div class="number">01</div>
+                        <h3>Web Application Development</h3>
+                        <p>
+                            Creating web interfaces and exploring how frontend
+                            technologies, backend logic and databases work
+                            together in an application.
+                        </p>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="number">02</div>
+                        <h3>Computer Configuration</h3>
+                        <p>
+                            Installing and configuring software, setting up
+                            computer systems and assisting with basic
+                            hardware and printer troubleshooting.
+                        </p>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="number">03</div>
+                        <h3>Data & Documentation</h3>
+                        <p>
+                            Handling digital information, maintaining
+                            documentation and using productivity tools
+                            to support ICT-related activities.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TOOLS -->
+        <section>
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">My toolkit</span>
+                    <h2>Tools I <span>Work With</span></h2>
+                    <p>
+                        Software and platforms I have used during my
+                        learning and practical ICT experience.
+                    </p>
+                </div>
+
+                <div class="tools-container">
+
+                    <div class="tools-grid">
+
+                        <div class="tool-item">
+                            <strong>VS Code</strong>
+                            <span>Code Editor</span>
+                        </div>
+
+                        <div class="tool-item">
+                            <strong>GitHub</strong>
+                            <span>Version Control</span>
+                        </div>
+
+                        <div class="tool-item">
+                            <strong>XAMPP</strong>
+                            <span>Local Development</span>
+                        </div>
+
+                        <div class="tool-item">
+                            <strong>MySQL</strong>
+                            <span>Database</span>
+                        </div>
+
+                        <div class="tool-item">
+                            <strong>Microsoft Word</strong>
+                            <span>Documentation</span>
+                        </div>
+
+                        <div class="tool-item">
+                            <strong>Microsoft Excel</strong>
+                            <span>Spreadsheets</span>
+                        </div>
+
+                        <div class="tool-item">
+                            <strong>Microsoft PowerPoint</strong>
+                            <span>Presentations</span>
+                        </div>
+
+                        <div class="tool-item">
+                            <strong>Windows</strong>
+                            <span>Operating System</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTINUOUS LEARNING -->
+        <section class="experience-section">
+
+            <div class="container">
+
+                <div class="learning-box">
+
+                    <div class="learning-content">
+
+                        <span class="eyebrow">Always improving</span>
+
+                        <h2>Learning Today. Building for Tomorrow.</h2>
+
+                        <p>
+                            Technology continues to evolve, and so do my
+                            interests. I am currently strengthening my
+                            programming foundations, exploring Python and
+                            expanding my understanding of artificial
+                            intelligence and computer systems.
+                        </p>
+
+                    </div>
+
+                    <div class="learning-badge">
+                        Continuous<br>Learning
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section">
+
+            <div class="container">
+
+                <div class="cta-box">
+
+                    <h2>Want to See My Work?</h2>
+
+                    <p>
+                        Explore some of the projects I have worked on and
+                        see how I apply my technical knowledge to practical
+                        ideas and solutions.
+                    </p>
+
+                    <a href="projects.html" class="button">
+                        Explore My Projects →
+                    </a>
+
+                    <a href="contact.html" class="button-outline">
+                        Get In Touch
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="currentYear"></span>
+                Peris Ruguru Njoroge. All rights reserved.
+            </p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("show");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+
+            menuToggle.textContent = isOpen ? "×" : "☰";
+        });
+
+        // Close the mobile menu after selecting a page.
+        document.querySelectorAll("#navLinks a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navLinks.classList.remove("show");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+                menuToggle.textContent = "☰";
+            });
+        });
+
+        // Automatically display the current year.
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html

@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Peris Ruguru Njoroge | Portfolio</title>
+
+<meta name="description"
+content="The professional portfolio of Peris Ruguru Njoroge, Computer Science student and aspiring AI engineer.">
+
+<meta name="theme-color" content="#FAF8FF">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+
+<style>
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    --background: #FAF8FF;
+
+    --purple: #A875D1;
+
+    --deep-purple: #7950B5;
+
+    --lavender: #E8D9FA;
+
+    --dark: #292633;
+
+    --gray: #77717F;
+
+    --white: #FFFFFF;
+
+    --border: #E9DFF0;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: 'DM Sans', sans-serif;
+
+    background: var(--background);
+
+    color: var(--dark);
+
+    overflow-x: hidden;
+
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =========================================
+   2. BACKGROUND DECORATIONS
+========================================= */
+
+.background-circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+.circle-one {
+
+    width: 450px;
+
+    height: 450px;
+
+    background: rgba(190, 153, 226, 0.18);
+
+    top: 100px;
+
+    right: -180px;
+
+    filter: blur(3px);
+
+}
+
+.circle-two {
+
+    width: 280px;
+
+    height: 280px;
+
+    background: rgba(232, 217, 250, 0.55);
+
+    bottom: 0;
+
+    left: -150px;
+
+    filter: blur(4px);
+
+}
+
+
+/* =========================================
+   3. NAVIGATION HEADER
+========================================= */
+
+header {
+
+    width: 100%;
+
+    height: 95px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 6%;
+
+    background: rgba(250, 248, 255, 0.92);
+
+    backdrop-filter: blur(15px);
+
+    -webkit-backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid rgba(180, 150, 210, 0.18);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+}
+
+
+/* LOGO */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    flex-shrink: 0;
+
+}
+
+.logo-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: white;
+
+    font-weight: 800;
+
+    font-size: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #C69AE8,
+        #8054BD
+    );
+
+    box-shadow: 0 6px 20px rgba(121, 80, 181, 0.25);
+
+}
+
+.logo-text h3 {
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+}
+
+.logo-text p {
+
+    font-size: 11px;
+
+    color: var(--gray);
+
+    margin-top: 3px;
+
+}
+
+
+/* NAVIGATION LINKS */
+
+nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+}
+
+nav a {
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #625C69;
+
+    position: relative;
+
+    transition: 0.3s;
+
+}
+
+nav a::after {
+
+    content: '';
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -8px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--purple);
+
+    transition: 0.3s;
+
+}
+
+nav a:hover,
+nav a.active {
+
+    color: var(--deep-purple);
+
+}
+
+nav a:hover::after,
+nav a.active::after {
+
+    width: 100%;
+
+}
+
+
+/* CV BUTTON */
+
+.cv-button {
+
+    padding: 13px 22px;
+
+    border-radius: 30px;
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    background: linear-gradient(
+        110deg,
+        #BD8BE5,
+        #8759C0
+    );
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    transition: 0.3s;
+
+    flex-shrink: 0;
+
+}
+
+.cv-button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(121, 80, 181, 0.25);
+
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.menu-button {
+
+    display: none;
+
+    background: none;
+
+    border: none;
+
+    font-size: 27px;
+
+    cursor: pointer;
+
+    color: var(--dark);
+
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero {
+
+    min-height: 680px;
+
+    padding: 70px 7%;
+
+    display: grid;
+
+    grid-template-columns: 1.1fr 0.9fr;
+
+    align-items: center;
+
+    gap: 50px;
+
+}
+
+
+/* LEFT CONTENT */
+
+.hero-content {
+
+    max-width: 650px;
+
+    animation: fadeUp 1s ease;
+
+}
+
+
+/* AVAILABILITY BADGE */
+
+.availability {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 11px 18px;
+
+    border-radius: 30px;
+
+    border: 1px solid #E7DDED;
+
+    background: white;
+
+    color: var(--deep-purple);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+.availability-dot {
+
+    width: 9px;
+
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #A875D1;
+
+    box-shadow: 0 0 0 4px rgba(168, 117, 209, 0.12);
+
+}
+
+
+/* INTRODUCTION LABEL */
+
+.intro-label {
+
+    margin-top: 35px;
+
+    color: var(--deep-purple);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+}
+
+
+/* MAIN HEADING */
+
+.hero h1 {
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: clamp(48px, 6vw, 76px);
+
+    font-weight: 800;
+
+    line-height: 1.08;
+
+    letter-spacing: -3px;
+
+    margin-top: 15px;
+
+}
+
+.hero h1 span {
+
+    color: var(--purple);
+
+}
+
+
+/* PROFESSIONAL TITLE */
+
+.hero h2 {
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    color: #6C6475;
+
+    margin-top: 20px;
+
+    line-height: 1.6;
+
+}
+
+
+/* DESCRIPTION */
+
+.hero-description {
+
+    max-width: 570px;
+
+    font-size: 15px;
+
+    color: var(--gray);
+
+    line-height: 1.9;
+
+    margin-top: 25px;
+
+}
+
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 32px;
+
+}
+
+.primary-button,
+.secondary-button {
+
+    padding: 16px 25px;
+
+    border-radius: 35px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+
+}
+
+.primary-button {
+
+    background: linear-gradient(
+        110deg,
+        #BD8BE5,
+        #8759C0
+    );
+
+    color: white;
+
+}
+
+.secondary-button {
+
+    border: 1px solid #CBB3E3;
+
+    color: var(--deep-purple);
+
+    background: white;
+
+}
+
+.primary-button:hover,
+.secondary-button:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 25px rgba(121, 80, 181, 0.18);
+
+}
+
+
+/* SOCIAL LINKS */
+
+.social-links {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 35px;
+
+}
+
+.social-links a {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: 1px solid #E3D8EC;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--deep-purple);
+
+    font-weight: 800;
+
+    font-size: 12px;
+
+    transition: 0.3s;
+
+}
+
+.social-links a:hover {
+
+    background: var(--deep-purple);
+
+    color: white;
+
+    transform: translateY(-4px);
+
+}
+
+
+/* =========================================
+   5. PROFILE IMAGE SECTION
+========================================= */
+
+.hero-image {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 500px;
+
+}
+
+
+/* GRADIENT CIRCLE BEHIND IMAGE */
+
+.image-decoration {
+
+    width: 400px;
+
+    height: 400px;
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #E8D9FA,
+        #C69AE8,
+        #A875D1
+    );
+
+    box-shadow: 0 20px 60px rgba(121, 80, 181, 0.15);
+
+}
+
+
+/* PROFILE IMAGE */
+
+.profile-image {
+
+    width: 350px;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    object-position: center 20%;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    z-index: 2;
+
+    border: 8px solid white;
+
+    outline: 2px solid #C69AE8;
+
+    outline-offset: 7px;
+
+    box-shadow: 0 20px 55px rgba(121, 80, 181, 0.22);
+
+    animation: floatImage 5s ease-in-out infinite;
+
+    transition: transform 0.4s ease;
+
+}
+
+.profile-image:hover {
+
+    transform: scale(1.025);
+
+}
+
+
+/* FLOATING INFORMATION CARDS */
+
+.floating-card {
+
+    position: absolute;
+
+    z-index: 3;
+
+    padding: 15px 20px;
+
+    background: white;
+
+    border: 1px solid #F0E7F8;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(80, 50, 110, 0.12);
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    color: #75677F;
+
+    backdrop-filter: blur(10px);
+
+    -webkit-backdrop-filter: blur(10px);
+
+}
+
+.card-top {
+
+    top: 65px;
+
+    left: -5px;
+
+}
+
+.card-bottom {
+
+    bottom: 65px;
+
+    right: -5px;
+
+}
+
+
+/* =========================================
+   6. ANIMATIONS
+========================================= */
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+@keyframes floatImage {
+
+    0%, 100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-10px);
+
+    }
+
+}
+
+
+/* =========================================
+   7. RESPONSIVE DESIGN
+========================================= */
+
+@media(max-width: 1100px) {
+
+    header {
+
+        padding: 0 4%;
+
+    }
+
+    nav {
+
+        gap: 17px;
+
+    }
+
+    nav a {
+
+        font-size: 12px;
+
+    }
+
+    .hero {
+
+        padding: 65px 5%;
+
+        gap: 25px;
+
+    }
+
+    .image-decoration {
+
+        width: 350px;
+
+        height: 350px;
+
+    }
+
+    .profile-image {
+
+        width: 310px;
+
+        height: 310px;
+
+    }
+
+}
+
+
+@media(max-width: 850px) {
+
+    header {
+
+        height: 85px;
+
+    }
+
+    nav {
+
+        gap: 12px;
+
+    }
+
+    nav a {
+
+        font-size: 11px;
+
+    }
+
+    .logo-text h3 {
+
+        font-size: 13px;
+
+    }
+
+    .cv-button {
+
+        padding: 11px 15px;
+
+        font-size: 11px;
+
+    }
+
+    .hero {
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        padding: 65px 7%;
+
+    }
+
+    .hero-content {
+
+        max-width: 100%;
+
+    }
+
+    .hero-description {
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+    .hero-buttons,
+    .social-links {
+
+        justify-content: center;
+
+    }
+
+    .hero-image {
+
+        margin-top: 20px;
+
+    }
+
+}
+
+
+@media(max-width: 650px) {
+
+    header {
+
+        height: 80px;
+
+        padding: 0 5%;
+
+    }
+
+    .menu-button {
+
+        display: block;
+
+    }
+
+    nav {
+
+        display: none;
+
+        position: absolute;
+
+        top: 80px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: white;
+
+        padding: 25px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 23px;
+
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+
+    }
+
+    nav.active {
+
+        display: flex;
+
+    }
+
+    nav a {
+
+        font-size: 14px;
+
+    }
+
+    .cv-button {
+
+        display: none;
+
+    }
+
+    .hero {
+
+        padding: 55px 6%;
+
+        gap: 10px;
+
+    }
+
+    .hero h1 {
+
+        font-size: 55px;
+
+    }
+
+    .hero h2 {
+
+        font-size: 17px;
+
+    }
+
+    .hero-description {
+
+        font-size: 14px;
+
+    }
+
+    .hero-image {
+
+        min-height: 390px;
+
+    }
+
+    .image-decoration {
+
+        width: 290px;
+
+        height: 290px;
+
+    }
+
+    .profile-image {
+
+        width: 250px;
+
+        height: 250px;
+
+    }
+
+    .card-top {
+
+        left: 0;
+
+        top: 35px;
+
+    }
+
+    .card-bottom {
+
+        right: 0;
+
+        bottom: 35px;
+
+    }
+
+}
+
+
+@media(max-width: 400px) {
+
+    .logo-icon {
+
+        width: 42px;
+
+        height: 42px;
+
+    }
+
+    .logo-text h3 {
+
+        font-size: 11px;
+
+    }
+
+    .logo-text p {
+
+        font-size: 9px;
+
+    }
+
+    .hero h1 {
+
+        font-size: 44px;
+
+    }
+
+    .hero h2 {
+
+        font-size: 15px;
+
+    }
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+    }
+
+    .primary-button,
+    .secondary-button {
+
+        justify-content: center;
+
+    }
+
+    .image-decoration {
+
+        width: 250px;
+
+        height: 250px;
+
+    }
+
+    .profile-image {
+
+        width: 215px;
+
+        height: 215px;
+
+    }
+
+    .floating-card {
+
+        padding: 11px 13px;
+
+        font-size: 9px;
+
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media(prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     BACKGROUND DECORATIONS
+========================================= -->
+
+<div class="background-circle circle-one"></div>
+
+<div class="background-circle circle-two"></div>
+
+
+
+<!-- =========================================
+     HEADER
+========================================= -->
+
+<header>
+
+
+    <a href="index.html" class="logo">
+
+        <div class="logo-icon">PN</div>
+
+        <div class="logo-text">
+
+            <h3>Peris Ruguru Njoroge</h3>
+
+            <p>Computer Science · Technology · Web</p>
+
+        </div>
+
+    </a>
+
+
+
+    <button
+        class="menu-button"
+        id="menuButton"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="navigation">
+
+        ☰
+
+    </button>
+
+
+
+    <nav id="navigation">
+
+        <a href="index.html" class="active">Home</a>
+
+        <a href="about.html">About</a>
+
+        <a href="education.html">Education</a>
+
+        <a href="skills.html">Skills</a>
+
+        <a href="projects.html">Projects</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+
+
+    <a
+        href="assets/Peris-Ruguru-Njoroge-CV.pdf"
+        class="cv-button"
+        download>
+
+        <span>↓</span>
+
+        Download CV
+
+    </a>
+
+
+</header>
+
+
+
+<!-- =========================================
+     HERO SECTION
+========================================= -->
+
+<section class="hero" id="home">
+
+
+    <!-- LEFT CONTENT -->
+
+    <div class="hero-content">
+
+
+        <div class="availability">
+
+            <span class="availability-dot"></span>
+
+            OPEN TO LEARNING & OPPORTUNITIES
+
+        </div>
+
+
+
+        <p class="intro-label">
+
+            HELLO, AND WELCOME
+
+        </p>
+
+
+
+        <h1>
+
+            Hi, I'm
+
+            <span>Peris<br>Njoroge.</span>
+
+        </h1>
+
+
+
+        <h2>
+
+            Computer Science Student
+
+            <span style="color:#B58BD8;">/</span>
+
+            Aspiring AI Engineer
+
+        </h2>
+
+
+
+        <p class="hero-description">
+
+            I'm passionate about technology, programming
+            and developing practical digital solutions.
+
+            I'm continuously expanding my technical knowledge,
+            exploring artificial intelligence and building
+            projects that turn ideas into meaningful solutions.
+
+        </p>
+
+
+
+        <!-- ACTION BUTTONS -->
+
+        <div class="hero-buttons">
+
+
+            <a href="projects.html" class="primary-button">
+
+                Explore My Work
+
+                <span>↗</span>
+
+            </a>
+
+
+
+            <a href="contact.html" class="secondary-button">
+
+                Let's Connect
+
+                <span>→</span>
+
+            </a>
+
+
+        </div>
+
+
+
+        <!-- SOCIAL LINKS -->
+
+        <div class="social-links">
+
+
+            <a
+                href="https://www.linkedin.com/in/peris-njoroge-a15862423"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn">
+
+                in
+
+            </a>
+
+
+
+            <a
+                href="https://github.com/peris-art"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub">
+
+                GH
+
+            </a>
+
+
+
+            <a
+                href="contact.html"
+                aria-label="Contact me">
+
+                @
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =====================================
+         PROFILE IMAGE
+    ====================================== -->
+
+    <div class="hero-image">
+
+
+        <!-- GRADIENT BACKGROUND -->
+
+        <div class="image-decoration"></div>
+
+
+
+        <!-- YOUR PHOTOGRAPH -->
+
+        <img
+
+            src="peris.jpeg"
+
+            alt="Portrait of peris"
+
+            class="profile-image"
+
+        >
+
+
+
+        <!-- FLOATING INFORMATION CARDS -->
+
+        <div class="floating-card card-top">
+
+            ✦ Curious mind. Practical builder.
+
+        </div>
+
+
+
+        <div class="floating-card card-bottom">
+
+            Learning · Building · Growing
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script>
+
+
+const menuButton = document.getElementById("menuButton");
+
+const navigation = document.getElementById("navigation");
+
+
+/* MOBILE NAVIGATION TOGGLE */
+
+menuButton.addEventListener("click", function() {
+
+    navigation.classList.toggle("active");
+
+    const expanded = navigation.classList.contains("active");
+
+    menuButton.setAttribute("aria-expanded", expanded);
+
+    menuButton.setAttribute(
+        "aria-label",
+        expanded ? "Close navigation" : "Open navigation"
+    );
+
+    menuButton.textContent = expanded ? "✕" : "☰";
+
+});
+
+
+/* CLOSE MENU AFTER CLICKING A LINK */
+
+document.querySelectorAll("#navigation a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navigation.classList.remove("active");
+
+        menuButton.setAttribute("aria-expanded", "false");
+
+        menuButton.setAttribute("aria-label", "Open navigation");
+
+        menuButton.textContent = "☰";
+
+    });
+
+});
+
+
+/* CLOSE MENU WHEN CLICKING OUTSIDE */
+
+document.addEventListener("click", function(event) {
+
+    if (
+        !navigation.contains(event.target) &&
+        !menuButton.contains(event.target)
+    ) {
+
+        navigation.classList.remove("active");
+
+        menuButton.setAttribute("aria-expanded", "false");
+
+        menuButton.setAttribute("aria-label", "Open navigation");
+
+        menuButton.textContent = "☰";
+
+    }
+
+});
+
+
+</script>
+
+
+</body>
+
+</html>
